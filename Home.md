@@ -2,5 +2,7 @@
 
 This project is all about writing up a MVC .NET Core App that is deployed and run through Docker and then deployed to Azure. It essence it is to test and validate all the aspects of .NET Core development on the Azure Platform.
 
-Authentication Experience - https://www.youtube.com/watch?v=oPuhMqKHj34 
+The first stop is authentication. I've recorded a short video to show you what the uX is like when a user authenticates with and Azure AD principal. The authentication is seamless and also includes MFA :-) 
+
+**Authentication Experience **- https://www.youtube.com/watch?v=oPuhMqKHj34 
 
